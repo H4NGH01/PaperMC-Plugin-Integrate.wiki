@@ -8,9 +8,9 @@ Features of PaperMC-Plugin-Integrate include:
 Plugin commands:
 * /mail
 * /admin-mail
-> /admin-mail list
-> /admin-mail clear
+ * /admin-mail list
+ * /admin-mail clear
 * /admin-stattrak
-> /admin-stattrak give
-> /admin-stattrak take
-> /admin-stattrak reset
+ * /admin-stattrak give
+ * /admin-stattrak take
+ * /admin-stattrak reset
