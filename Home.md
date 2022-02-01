@@ -12,5 +12,8 @@ Features of PaperMC-Plugin-Integrate include:
 
 Plugin commands:
 * /mail
+> open mailbox menu
 * /admin-mail
+> admin mail command
 * /admin-stattrak
+> admin stattrak command
