@@ -1,5 +1,7 @@
 Welcome to the PaperMC-Plugin-Integrate wiki!
+
 PaperMC-Plugin-Integrate is a plugin for PaperMC server.
+
 The resource pack is used for display different language.
 
 ***
